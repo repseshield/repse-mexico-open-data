@@ -1,0 +1,59 @@
+{
+  "dataset": "Mexico UMA (Unidad de Medida y Actualización) Official Daily Values & REPSE Fine Ranges",
+  "publisher": "RepseShield (https://repseshield.com)",
+  "source_agency": "INEGI / Diario Oficial de la Federación (DOF)",
+  "canonical_pages": {
+    "es_penalties": "https://repseshield.com/guias/multas-y-sanciones-repse",
+    "en_penalties": "https://repseshield.com/en/guides/repse-fines-penalties"
+  },
+  "values": [
+    {
+      "year": 2024,
+      "daily_mxn": 108.57,
+      "effective_from": "2024-02-01",
+      "effective_to": "2025-01-31",
+      "dof_publication_date": "2024-01-10",
+      "dof_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5714085&fecha=10/01/2024",
+      "lft_1004c_fine_mxn": {
+        "min_2000_uma": 217140.0,
+        "max_50000_uma": 5428500.0
+      },
+      "lss_icsoe_fine_mxn": {
+        "min_500_uma": 54285.0,
+        "max_2000_uma": 217140.0
+      }
+    },
+    {
+      "year": 2025,
+      "daily_mxn": 113.14,
+      "effective_from": "2025-02-01",
+      "effective_to": "2026-01-31",
+      "dof_publication_date": "2025-01-10",
+      "dof_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5746930&fecha=10/01/2025",
+      "lft_1004c_fine_mxn": {
+        "min_2000_uma": 226280.0,
+        "max_50000_uma": 5657000.0
+      },
+      "lss_icsoe_fine_mxn": {
+        "min_500_uma": 56570.0,
+        "max_2000_uma": 226280.0
+      }
+    },
+    {
+      "year": 2026,
+      "daily_mxn": 117.31,
+      "effective_from": "2026-02-01",
+      "effective_to": "2027-01-31",
+      "dof_publication_date": "2026-01-09",
+      "dof_url": "https://www.dof.gob.mx/nota_detalle.php?codigo=5778072&fecha=09/01/2026",
+      "lft_1004c_fine_mxn": {
+        "min_2000_uma": 234620.0,
+        "max_50000_uma": 5865500.0
+      },
+      "lss_icsoe_fine_mxn": {
+        "min_500_uma": 58655.0,
+        "max_2000_uma": 234620.0
+      }
+    }
+  ]
+}

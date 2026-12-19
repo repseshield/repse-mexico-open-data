@@ -1,0 +1,96 @@
+{
+  "dataset": "Mexico REPSE Quad-Monthly Filing Deadlines (ICSOE - IMSS & SISUB - INFONAVIT)",
+  "publisher": "RepseShield (https://repseshield.com)",
+  "legal_basis": {
+    "icsoe": "Ley del Seguro Social (LSS) Art. 15 A; Lineamientos IMSS numeral 5.5",
+    "sisub": "Ley del Infonavit Art. 29 Bis; Ley Federal de Procedimiento Administrativo (LFPA) Art. 28",
+    "penalty_icsoe": "500 to 2,000 UMA (LSS Art. 304 A fracc. XXII & Art. 304 B fracc. V)"
+  },
+  "canonical_pages": {
+    "es": "https://repseshield.com/guias/calendario-icsoe-sisub",
+    "en": "https://repseshield.com/en/guides/icsoe-sisub-deadlines"
+  },
+  "deadlines": [
+    {
+      "period_es": "Septiembre a diciembre de 2025",
+      "period_en": "September to December 2025",
+      "statutory_day": "2026-01-17",
+      "statutory_weekday": "Saturday",
+      "icsoe_last_day": "2026-01-19",
+      "sisub_last_day": "2026-01-19",
+      "rolled_to_next_business_day": true
+    },
+    {
+      "period_es": "Enero a abril de 2026",
+      "period_en": "January to April 2026",
+      "statutory_day": "2026-05-17",
+      "statutory_weekday": "Sunday",
+      "icsoe_last_day": "2026-05-18",
+      "sisub_last_day": "2026-05-18",
+      "rolled_to_next_business_day": true
+    },
+    {
+      "period_es": "Mayo a agosto de 2026",
+      "period_en": "May to August 2026",
+      "statutory_day": "2026-09-17",
+      "statutory_weekday": "Thursday",
+      "icsoe_last_day": "2026-09-17",
+      "sisub_last_day": "2026-09-17",
+      "rolled_to_next_business_day": false
+    },
+    {
+      "period_es": "Septiembre a diciembre de 2026",
+      "period_en": "September to December 2026",
+      "statutory_day": "2027-01-17",
+      "statutory_weekday": "Sunday",
+      "icsoe_last_day": "2027-01-18",
+      "sisub_last_day": "2027-01-18",
+      "rolled_to_next_business_day": true
+    },
+    {
+      "period_es": "Enero a abril de 2027",
+      "period_en": "January to April 2027",
+      "statutory_day": "2027-05-17",
+      "statutory_weekday": "Monday",
+      "icsoe_last_day": "2027-05-17",
+      "sisub_last_day": "2027-05-17",
+      "rolled_to_next_business_day": false
+    },
+    {
+      "period_es": "Mayo a agosto de 2027",
+      "period_en": "May to August 2027",
+      "statutory_day": "2027-09-17",
+      "statutory_weekday": "Friday",
+      "icsoe_last_day": "2027-09-17",
+      "sisub_last_day": "2027-09-17",
+      "rolled_to_next_business_day": false
+    },
+    {
+      "period_es": "Septiembre a diciembre de 2027",
+      "period_en": "September to December 2027",
+      "statutory_day": "2028-01-17",
+      "statutory_weekday": "Monday",
+      "icsoe_last_day": "2028-01-17",
+      "sisub_last_day": "2028-01-17",
+      "rolled_to_next_business_day": false
+    },
+    {
+      "period_es": "Enero a abril de 2028",
+      "period_en": "January to April 2028",
+      "statutory_day": "2028-05-17",
+      "statutory_weekday": "Wednesday",
+      "icsoe_last_day": "2028-05-17",
+      "sisub_last_day": "2028-05-17",
+      "rolled_to_next_business_day": false
+    },
+    {
+      "period_es": "Mayo a agosto de 2028",
+      "period_en": "May to August 2028",
+      "statutory_day": "2028-09-17",
+      "statutory_weekday": "Sunday",
+      "icsoe_last_day": "2028-09-18",
+      "sisub_last_day": "2028-09-18",
+      "rolled_to_next_business_day": true
+    }
+  ]
+}
